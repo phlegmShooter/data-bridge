@@ -1,0 +1,28 @@
+server:
+  port: 8080 # Default port for the local engine
+
+spring:
+  application:
+    name: databridge-engine
+
+  # SQLite local database configuration
+  datasource:
+    driver-class-name: org.sqlite.JDBC
+    url: jdbc:sqlite:databridge.db
+    username: sa
+    password: sa
+    
+  sql:
+    init:
+      mode: always # Always execute schema.sql on startup to create tables if they don't exist
+      schema-locations: classpath:schema.sql
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+
+# Logging
+logging:
+  level:
+    com.data.bridge: DEBUG

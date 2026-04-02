@@ -1,0 +1,73 @@
+# ==================================================
+# DataBridge .gitignore
+# ==================================================
+
+# --------------------------------------------------
+# 1. Java / Maven Backend
+# --------------------------------------------------
+target/
+!.mvn/wrapper/maven-wrapper.jar
+logs/
+*.log
+
+# --------------------------------------------------
+# 2. Node.js / Vue / Electron Frontend (ui directory)
+# --------------------------------------------------
+ui/node_modules/
+ui/dist/
+ui/dist-ssr/
+ui/dist-electron/
+ui/dist-electron-release/
+ui/release/
+ui/*.local
+ui/npm-debug.log*
+ui/yarn-debug.log*
+ui/yarn-error.log*
+ui/pnpm-debug.log*
+
+# Electron bundled JRE and temp files
+ui/bundled-jre/
+ui/jre17.zip
+ui/scripts/_temp/
+
+# --------------------------------------------------
+# 3. Local SQLite Databases
+# --------------------------------------------------
+databridge.db
+db.sqlite
+*.db
+*.sqlite
+*.sqlite3
+
+# --------------------------------------------------
+# 4. IDEs and Editors
+# --------------------------------------------------
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# --------------------------------------------------
+# 5. OS Generated Files
+# --------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
